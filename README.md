@@ -39,7 +39,7 @@ Traditional technical screening is broken. Engineering managers waste valuable s
 
 Check out our full walkthrough and product pitch:
 
-👉 **[Watch HIREVIUM Demo on YouTube](https://www.youtube.com/watch?v=SJ4Q15f2BBY)**
+👉 **[Watch HIREVIUM Demo on YouTube](https://drive.google.com/file/d/1VQcEfWcMTtJMTbrgN5AIsM4b5zeC5XKk/view?usp=sharing)**
 
 ---
 
