@@ -180,7 +180,7 @@ export default function LandingPage() {
               </button>
               
               <a 
-                href="https://youtu.be/SJ4Q15f2BBY?si=hWcdxcIH48DJdyKV"
+                href="https://drive.google.com/file/d/1VQcEfWcMTtJMTbrgN5AIsM4b5zeC5XKk/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto px-8 py-4 glass hover:bg-white/5 rounded-xl font-medium transition-all flex items-center justify-center space-x-2 cursor-pointer"
